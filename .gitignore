@@ -1,0 +1,7 @@
+build/
+certs/*.key
+certs/*.pem
+*.json
+.env
+logs/
+data/
