@@ -19,3 +19,8 @@ chat_target(chat_server src/server.cpp)
 chat_target(chat_client src/client.cpp)
 chat_target(attacker tests/attacker.cpp)
 chat_target(bot_test tests/bot_test.cpp)
+
+# Step 6 scheduler tests. Standalone on purpose: the scheduler is pure C++17,
+# so this target builds and runs without OpenSSL, libsodium or libcurl.
+add_executable(scheduler_test tests/scheduler_test.cpp)
+target_link_libraries(scheduler_test PRIVATE Threads::Threads)
