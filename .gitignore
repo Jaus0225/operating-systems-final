@@ -6,3 +6,4 @@ certs/*.pem
 logs/
 data/
 .DS_Store # macOS junk, currently untracked
+.DS_Store
